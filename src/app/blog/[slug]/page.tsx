@@ -1,4 +1,4 @@
-import Image from "next/image";
+import "./article.css";
 import ThemedImage from "@/components/blog/ThemedImage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -181,7 +181,7 @@ export default async function BlogPostPage({ params }: BlogPageProps) {
               alt={blog.title}
               fill
               priority
-              sizes="(max-width: 900px) 100vw, 1180px"
+              sizes="(max-width: 890px) 90vw, 800px"
             />
           </div>
 

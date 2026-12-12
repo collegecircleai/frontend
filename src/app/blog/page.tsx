@@ -16,6 +16,7 @@ import {
 import Header from "@/components/landing/Header";
 import ThemedImage from "@/components/blog/ThemedImage";
 import { blogs } from "@/data/blogs";
+import "./blog.css";
 
 const categories = [
   "All",
